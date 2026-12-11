@@ -1,0 +1,14 @@
+[
+  {
+    "source_id": "fictional-policy-001",
+    "text": "The fictional service provides support from 9 to 5 on weekdays."
+  },
+  {
+    "source_id": "fictional-policy-002",
+    "text": "The fictional service allows account holders to request a reset link."
+  },
+  {
+    "source_id": "fictional-policy-003",
+    "text": "The fictional dashboard displays a sample monthly summary."
+  }
+]
