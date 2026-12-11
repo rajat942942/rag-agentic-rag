@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a focused retrieval or evaluation improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Retrieval or learning goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and evaluation case
+    validations:
+      required: true
+  - type: checkboxes
+    id: attribution
+    attributes:
+      label: Sources and safety
+      options:
+        - label: Proposal documents corpus provenance and preserves source attribution.
+          required: true

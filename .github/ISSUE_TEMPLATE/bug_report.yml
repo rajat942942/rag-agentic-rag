@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a reproducible retrieval or setup issue.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include query, fictional/minimal corpus, command, and observed output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected retrieval or source behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data
+      options:
+        - label: Reproduction contains no private corpus, personal data, or credentials.
+          required: true
